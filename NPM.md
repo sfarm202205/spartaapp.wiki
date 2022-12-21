@@ -89,3 +89,10 @@ CLIENT_SECRET=Y0987654321
 .env 파일은 다음과 같이 dotenv 모듈을 사용해서 쉽게 관련 정보를 불러올 수 있어.
 
 
+
+
+require('dotenv').config();
+console.log('CLIENT_ID=' + process.env.CLIENT_ID);
+console.log('CLIENT_SECRET=' + process.env.CLIENT_SECRET);
+
+
